@@ -1,0 +1,21 @@
+1st prompt to modify the landing page 
+
+Add a footer section if it does not already exist.
+2. Inside the footer, add:
+   - "Terms & Conditions"
+   - "Privacy Policy"
+
+3. Both links should:
+   - Be horizontally aligned
+   - Have proper spacing
+   - Be responsive
+   - Match the existing website theme/style
+   - Open their respective pages correctly
+
+4. Create separate pages/files/routes for:
+   - Terms & Conditions
+   - Privacy Policy
+
+All these changes should be implemented in @templates/base.html
+make it with the same design as the main websiteor apllication have.
+

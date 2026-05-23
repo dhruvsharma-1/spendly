@@ -31,9 +31,15 @@
 
     <footer class="footer">
         <div class="footer-inner">
-            <span class="brand-icon">◈</span>
-            <span class="footer-name">Spendly</span>
+            <div class="footer-brand">
+                <span class="brand-icon">◈</span>
+                <span class="footer-name">Spendly</span>
+            </div>
             <p class="footer-copy">Track every rupee. Own your finances.</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="{{ url_for('terms') }}">Terms & Conditions</a>
+                <a href="{{ url_for('privacy') }}">Privacy Policy</a>
+            </nav>
         </div>
     </footer>
 
